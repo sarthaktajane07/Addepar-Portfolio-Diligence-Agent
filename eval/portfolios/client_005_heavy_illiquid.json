@@ -1,0 +1,78 @@
+{
+  "client_id": "CLI-005",
+  "name": "Oakridge Alternative Partners (Heavy Illiquid)",
+  "holdings": [
+    {
+      "ticker": "PRVEX",
+      "name": "Horizon Private Equity Fund IV",
+      "quantity": 2000.0,
+      "price": 100.0,
+      "asset_class": "alternative",
+      "sector": "Private Markets"
+    },
+    {
+      "ticker": "CRDFX",
+      "name": "Meridian Direct Lending & Private Credit LP",
+      "quantity": 1800.0,
+      "price": 100.0,
+      "asset_class": "alternative",
+      "sector": "Private Markets"
+    },
+    {
+      "ticker": "MUBI",
+      "name": "Municipal Revenue Bond 2034",
+      "quantity": 1200.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Municipal Bonds"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "quantity": 450.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "quantity": 225.0,
+      "price": 400.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "quantity": 437.5,
+      "price": 160.0,
+      "asset_class": "equity",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "quantity": 350.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "AGG",
+      "name": "iShares Core U.S. Aggregate Bond ETF",
+      "quantity": 1300.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Broad Fixed Income"
+    },
+    {
+      "ticker": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "quantity": 500.0,
+      "price": 100.0,
+      "asset_class": "cash",
+      "sector": "Treasury Bills"
+    }
+  ]
+}

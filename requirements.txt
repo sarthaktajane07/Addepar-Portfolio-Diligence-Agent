@@ -1,0 +1,17 @@
+pydantic>=2
+pydantic-ai
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-google-genai
+langgraph
+langchain-mcp>=1.9.0,<2.0.0-adapters
+mcp>=1.9.0,<2.0.0
+chromadb
+sentence-transformers
+streamlit
+pandas
+pyyaml
+python-dotenv
+pytest

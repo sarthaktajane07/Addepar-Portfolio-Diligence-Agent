@@ -1,0 +1,78 @@
+{
+  "client_id": "CLI-004",
+  "name": "Silicon Valley Executive Trust (Tech Overconcentration)",
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "quantity": 600.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "quantity": 300.0,
+      "price": 400.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "quantity": 1120.0,
+      "price": 125.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Super Micro Computer",
+      "quantity": 2000.0,
+      "price": 50.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "quantity": 437.5,
+      "price": 160.0,
+      "asset_class": "equity",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "quantity": 250.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "AGG",
+      "name": "iShares Core U.S. Aggregate Bond ETF",
+      "quantity": 2000.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Broad Fixed Income"
+    },
+    {
+      "ticker": "LQD",
+      "name": "iShares iBoxx Investment Grade Corporate Bond ETF",
+      "quantity": 909.0909,
+      "price": 110.0,
+      "asset_class": "fixed_income",
+      "sector": "Investment Grade Credit"
+    },
+    {
+      "ticker": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "quantity": 1000.0,
+      "price": 100.0,
+      "asset_class": "cash",
+      "sector": "Treasury Bills"
+    }
+  ]
+}

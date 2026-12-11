@@ -1,0 +1,70 @@
+{
+  "client_id": "CLI-003",
+  "name": "Vanguardia Founder Account (Single Position Breach)",
+  "holdings": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "quantity": 1760.0,
+      "price": 125.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "quantity": 800.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "quantity": 500.0,
+      "price": 160.0,
+      "asset_class": "equity",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "quantity": 400.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble Co.",
+      "quantity": 352.9412,
+      "price": 170.0,
+      "asset_class": "equity",
+      "sector": "Consumer Staples"
+    },
+    {
+      "ticker": "AGG",
+      "name": "iShares Core U.S. Aggregate Bond ETF",
+      "quantity": 2000.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Broad Fixed Income"
+    },
+    {
+      "ticker": "TLT",
+      "name": "iShares 20+ Year Treasury Bond ETF",
+      "quantity": 1000.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Government Bonds"
+    },
+    {
+      "ticker": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "quantity": 1000.0,
+      "price": 100.0,
+      "asset_class": "cash",
+      "sector": "Treasury Bills"
+    }
+  ]
+}

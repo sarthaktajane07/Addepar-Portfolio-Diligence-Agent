@@ -1,0 +1,58 @@
+policy_name: Aggressive
+description: Long-term capital appreciation mandate allowing higher equity concentration, sector tilts, and private market illiquidity.
+clauses:
+  - id: IPS-1.1
+    type: single_position_cap
+    description: No single holding may exceed 15% of total portfolio market value.
+    limit: 0.15
+    severity_if_breached: critical
+
+  - id: IPS-2.1
+    type: sector_cap
+    description: No single sector may exceed 40% of total portfolio market value.
+    limit: 0.40
+    severity_if_breached: moderate
+
+  - id: IPS-3.1
+    type: asset_class_range
+    asset_class: equity
+    description: Total equity allocation must remain between 60% and 90% of total portfolio value.
+    min: 0.60
+    max: 0.90
+    severity_if_breached: moderate
+
+  - id: IPS-3.2
+    type: asset_class_range
+    asset_class: fixed_income
+    description: Total fixed income allocation must remain between 0% and 25% of total portfolio value.
+    min: 0.00
+    max: 0.25
+    severity_if_breached: informational
+
+  - id: IPS-3.3
+    type: asset_class_range
+    asset_class: cash
+    description: Cash and cash equivalents must remain between 0% and 10% of total portfolio value.
+    min: 0.00
+    max: 0.10
+    severity_if_breached: informational
+
+  - id: IPS-3.4
+    type: asset_class_range
+    asset_class: alternative
+    description: Alternative investments may not exceed 30% of total portfolio value.
+    min: 0.00
+    max: 0.30
+    severity_if_breached: moderate
+
+  - id: IPS-4.1
+    type: liquidity_min
+    description: At least 55% of the portfolio must be liquidatable within 5 trading days under normal market volume.
+    limit: 0.55
+    severity_if_breached: critical
+
+  - id: IPS-4.2
+    type: illiquid_max
+    description: Illiquid holdings may not exceed 25% of total portfolio market value.
+    limit: 0.25
+    severity_if_breached: critical

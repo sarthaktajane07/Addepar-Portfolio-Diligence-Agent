@@ -1,0 +1,62 @@
+{
+  "client_id": "CLI-009",
+  "name": "Apex Concentrated Endowment (Multi-Violation)",
+  "holdings": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "quantity": 2000.0,
+      "price": 125.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "quantity": 375.0,
+      "price": 400.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Super Micro Computer",
+      "quantity": 2000.0,
+      "price": 50.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "BIOTX",
+      "name": "BioTherapeutics SmallCap",
+      "quantity": 4000.0,
+      "price": 25.0,
+      "asset_class": "equity",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "PRVEX",
+      "name": "Horizon Private Equity Fund IV",
+      "quantity": 1800.0,
+      "price": 100.0,
+      "asset_class": "alternative",
+      "sector": "Private Markets"
+    },
+    {
+      "ticker": "CRDFX",
+      "name": "Meridian Direct Lending & Private Credit LP",
+      "quantity": 1200.0,
+      "price": 100.0,
+      "asset_class": "alternative",
+      "sector": "Private Markets"
+    },
+    {
+      "ticker": "AGG",
+      "name": "iShares Core U.S. Aggregate Bond ETF",
+      "quantity": 1000.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Broad Fixed Income"
+    }
+  ]
+}

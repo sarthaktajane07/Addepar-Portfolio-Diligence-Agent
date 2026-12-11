@@ -1,0 +1,118 @@
+{
+  "client_id": "CLI-001",
+  "name": "Alderwood Family Trust (Conservative Clean)",
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "quantity": 350.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "quantity": 437.5,
+      "price": 160.0,
+      "asset_class": "equity",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "quantity": 350.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble Co.",
+      "quantity": 400.0,
+      "price": 170.0,
+      "asset_class": "equity",
+      "sector": "Consumer Staples"
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil Corp.",
+      "quantity": 600.0,
+      "price": 120.0,
+      "asset_class": "equity",
+      "sector": "Energy"
+    },
+    {
+      "ticker": "AGG",
+      "name": "iShares Core U.S. Aggregate Bond ETF",
+      "quantity": 800.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Broad Fixed Income"
+    },
+    {
+      "ticker": "TLT",
+      "name": "iShares 20+ Year Treasury Bond ETF",
+      "quantity": 800.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Government Bonds"
+    },
+    {
+      "ticker": "LQD",
+      "name": "iShares iBoxx Investment Grade Corporate Bond ETF",
+      "quantity": 727.2727272727273,
+      "price": 110.0,
+      "asset_class": "fixed_income",
+      "sector": "Investment Grade Credit"
+    },
+    {
+      "ticker": "HYG",
+      "name": "iShares iBoxx High Yield Corporate Bond ETF",
+      "quantity": 1000.0,
+      "price": 80.0,
+      "asset_class": "fixed_income",
+      "sector": "High Yield Credit"
+    },
+    {
+      "ticker": "MUBI",
+      "name": "Municipal Revenue Bond 2034",
+      "quantity": 800.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Municipal Bonds"
+    },
+    {
+      "ticker": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "quantity": 800.0,
+      "price": 100.0,
+      "asset_class": "cash",
+      "sector": "Treasury Bills"
+    },
+    {
+      "ticker": "VMFXX",
+      "name": "Vanguard Federal Money Market Fund",
+      "quantity": 80000.0,
+      "price": 1.0,
+      "asset_class": "cash",
+      "sector": "Money Market"
+    },
+    {
+      "ticker": "VNQ",
+      "name": "Vanguard Real Estate ETF",
+      "quantity": 800.0,
+      "price": 90.0,
+      "asset_class": "alternative",
+      "sector": "Real Estate"
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "quantity": 51.42857142857143,
+      "price": 350.0,
+      "asset_class": "equity",
+      "sector": "Industrials"
+    }
+  ]
+}

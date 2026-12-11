@@ -1,0 +1,102 @@
+{
+  "client_id": "CLI-008",
+  "name": "Summit Venture Family Office (Aggressive Clean)",
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "quantity": 500.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "quantity": 250.0,
+      "price": 400.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "quantity": 800.0,
+      "price": 125.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "quantity": 625.0,
+      "price": 160.0,
+      "asset_class": "equity",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group",
+      "quantity": 160.0,
+      "price": 500.0,
+      "asset_class": "equity",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "quantity": 450.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "BRKB",
+      "name": "Berkshire Hathaway Inc.",
+      "quantity": 200.0,
+      "price": 450.0,
+      "asset_class": "equity",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "quantity": 257.1429,
+      "price": 350.0,
+      "asset_class": "equity",
+      "sector": "Industrials"
+    },
+    {
+      "ticker": "HYG",
+      "name": "iShares iBoxx High Yield Corporate Bond ETF",
+      "quantity": 1250.0,
+      "price": 80.0,
+      "asset_class": "fixed_income",
+      "sector": "High Yield Credit"
+    },
+    {
+      "ticker": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "quantity": 500.0,
+      "price": 100.0,
+      "asset_class": "cash",
+      "sector": "Treasury Bills"
+    },
+    {
+      "ticker": "VNQ",
+      "name": "Vanguard Real Estate ETF",
+      "quantity": 555.5556,
+      "price": 90.0,
+      "asset_class": "alternative",
+      "sector": "Real Estate"
+    },
+    {
+      "ticker": "PRVEX",
+      "name": "Horizon Private Equity Fund IV",
+      "quantity": 500.0,
+      "price": 100.0,
+      "asset_class": "alternative",
+      "sector": "Private Markets"
+    }
+  ]
+}

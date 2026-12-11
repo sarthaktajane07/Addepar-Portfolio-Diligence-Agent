@@ -1,0 +1,70 @@
+{
+  "client_id": "CLI-010",
+  "name": "Redwood Capital Advisory (Balanced Edge Case)",
+  "holdings": [
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "quantity": 900.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "BRKB",
+      "name": "Berkshire Hathaway Inc.",
+      "quantity": 311.1111,
+      "price": 450.0,
+      "asset_class": "equity",
+      "sector": "Financials"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "quantity": 450.0,
+      "price": 200.0,
+      "asset_class": "equity",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "quantity": 562.5,
+      "price": 160.0,
+      "asset_class": "equity",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "AGG",
+      "name": "iShares Core U.S. Aggregate Bond ETF",
+      "quantity": 2000.0,
+      "price": 100.0,
+      "asset_class": "fixed_income",
+      "sector": "Broad Fixed Income"
+    },
+    {
+      "ticker": "LQD",
+      "name": "iShares iBoxx Investment Grade Corporate Bond ETF",
+      "quantity": 818.1818,
+      "price": 110.0,
+      "asset_class": "fixed_income",
+      "sector": "Investment Grade Credit"
+    },
+    {
+      "ticker": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "quantity": 500.0,
+      "price": 100.0,
+      "asset_class": "cash",
+      "sector": "Treasury Bills"
+    },
+    {
+      "ticker": "PRVEX",
+      "name": "Horizon Private Equity Fund IV",
+      "quantity": 1600.0,
+      "price": 100.0,
+      "asset_class": "alternative",
+      "sector": "Private Markets"
+    }
+  ]
+}

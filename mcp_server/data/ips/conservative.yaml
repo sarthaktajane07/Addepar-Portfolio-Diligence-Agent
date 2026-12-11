@@ -1,0 +1,58 @@
+policy_name: Conservative
+description: Capital preservation and income-focused mandate with strict concentration, equity exposure, and liquidity guardrails.
+clauses:
+  - id: IPS-1.1
+    type: single_position_cap
+    description: No single holding may exceed 8% of total portfolio market value.
+    limit: 0.08
+    severity_if_breached: critical
+
+  - id: IPS-2.1
+    type: sector_cap
+    description: No single GICS or thematic sector may exceed 25% of total portfolio market value.
+    limit: 0.25
+    severity_if_breached: moderate
+
+  - id: IPS-3.1
+    type: asset_class_range
+    asset_class: equity
+    description: Total equity allocation must remain between 15% and 40% of total portfolio value.
+    min: 0.15
+    max: 0.40
+    severity_if_breached: critical
+
+  - id: IPS-3.2
+    type: asset_class_range
+    asset_class: fixed_income
+    description: Total fixed income allocation must remain between 40% and 75% of total portfolio value.
+    min: 0.40
+    max: 0.75
+    severity_if_breached: moderate
+
+  - id: IPS-3.3
+    type: asset_class_range
+    asset_class: cash
+    description: Cash and cash equivalents must remain between 5% and 25% of total portfolio value.
+    min: 0.05
+    max: 0.25
+    severity_if_breached: informational
+
+  - id: IPS-3.4
+    type: asset_class_range
+    asset_class: alternative
+    description: Alternative investments may not exceed 10% of total portfolio value.
+    min: 0.00
+    max: 0.10
+    severity_if_breached: moderate
+
+  - id: IPS-4.1
+    type: liquidity_min
+    description: At least 85% of the portfolio must be liquidatable within 5 trading days under normal market volume.
+    limit: 0.85
+    severity_if_breached: critical
+
+  - id: IPS-4.2
+    type: illiquid_max
+    description: Illiquid holdings may not exceed 5% of total portfolio market value.
+    limit: 0.05
+    severity_if_breached: critical
